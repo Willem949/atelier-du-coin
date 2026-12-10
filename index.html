@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+
+  <!-- À modifier pour un autre commerce : titre, description, adresse du site -->
+  <title>L’Atelier du Coin | Boutique de créateurs à Colombes (92)</title>
+  <meta name="description" content="Boutique de créateurs à Colombes (92) : décoration, idées cadeaux et petite maroquinerie faites main. Réservez en ligne, retirez près de la gare.">
+
+  <link rel="canonical" href="https://willem949.github.io/atelier-du-coin/">
+  <meta property="og:url" content="https://willem949.github.io/atelier-du-coin/">
+  <meta property="og:image" content="https://willem949.github.io/atelier-du-coin/images/partage.jpg">
+  <meta property="og:title" content="L’Atelier du Coin, boutique de créateurs à Colombes">
+  <meta property="og:description" content="Décoration, cadeaux et petite maroquinerie, faits main par des créateurs d’ici.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/contenu.js" defer></script>
+  <script src="js/produits.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <p class="ouverture" data-statut></p>
+    <button id="bouton-menu" class="bouton-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Menu principal">
+      <a href="#produits">La boutique</a>
+      <a href="#createurs">Créateurs</a>
+      <a href="#ateliers">Ateliers</a>
+      <a href="#visite">Horaires et accès</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <section class="accueil">
+      <h1>L’Atelier <span>du Coin</span></h1>
+      <div class="accueil-texte">
+        <p>De la vaisselle, du cuir, du papier et des cadeaux, fabriqués par des gens qu’on connaît à Colombes et juste autour.</p>
+        <div class="boutons">
+          <a class="bouton bouton-plein" href="#produits">Voir les produits</a>
+          <a class="bouton bouton-contour" href="#visite">Nous rendre visite</a>
+        </div>
+      </div>
+      <picture class="accueil-photo">
+        <source media="(max-width: 47.99rem)" srcset="images/boutique-mobile.jpg" width="1000" height="944">
+        <img src="images/boutique.jpg" width="2000" height="1266" fetchpriority="high"
+             alt="Les étagères de la boutique au soleil : vases, bols, mugs, planches en bois et fleurs séchées">
+      </picture>
+    </section>
+
+    <noscript>
+      <p class="sans-js">Activez JavaScript dans votre navigateur pour voir les produits, les ateliers et les horaires.</p>
+    </noscript>
+
+    <section id="produits" class="produits">
+      <div class="produits-tete">
+        <h2>Sur les étagères en ce moment</h2>
+        <p>On ne vend pas en ligne. Réservez par SMS ou par e-mail, on vous le garde, vous passez le voir en vrai.</p>
+      </div>
+      <div id="filtres" class="filtres" role="group" aria-label="Filtrer les produits"></div>
+      <p id="filtre-createur" class="filtre-createur" hidden></p>
+      <p id="resultat" class="invisible" role="status"></p>
+      <ul id="produits-liste" class="produits-liste" role="list"></ul>
+    </section>
+
+    <section id="createurs" class="createurs">
+      <h2>Les mains derrière</h2>
+      <ul id="createurs-liste" class="createurs-liste" role="list"></ul>
+    </section>
+
+    <section id="ateliers" class="ateliers">
+      <div class="ateliers-texte">
+        <h2>Venez mettre les mains dedans</h2>
+        <p>Les ateliers ont lieu à la boutique, autour de la grande table. Tout le matériel est compris.</p>
+        <ol id="ateliers-liste" class="ateliers-liste" role="list"></ol>
+      </div>
+      <img src="images/atelier.jpg" width="1500" height="1125" loading="lazy"
+           alt="Une table d’atelier en plein travail : gravures bleues, rouleau encreur, gouges et papiers découpés">
+    </section>
+
+    <section id="visite" class="visite">
+      <h2>Passez nous voir</h2>
+      <div class="visite-grille">
+        <div class="visite-adresse">
+          <address>
+            <span data-texte="rue"></span><br>
+            <span data-texte="ville"></span>
+          </address>
+          <p>En sortant de la gare de Colombes, prenez la rue piétonne. C’est à quatre minutes, sur un angle.</p>
+          <p>
+            <a data-lien="telephone" href="#visite"><span data-texte="telephone"></span></a><br>
+            <a data-lien="maps" href="#visite" target="_blank" rel="noopener">Itinéraire sur Google Maps</a>
+          </p>
+          <table>
+            <caption class="invisible">Horaires d’ouverture</caption>
+            <tbody id="horaires"></tbody>
+          </table>
+        </div>
+        <div class="visite-plan">
+          <a data-lien="maps" href="#visite" target="_blank" rel="noopener">
+            <img src="images/plan.svg" width="620" height="465" loading="lazy"
+                 alt="Plan : la boutique est à l’angle de la rue Saint-Denis et de la rue des Glycines, à 300 mètres à l’ouest de la gare de Colombes. Ouvre Google Maps.">
+          </a>
+          <p class="credit">Plan © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>
+        </div>
+      </div>
+
+      <div class="services-grille">
+        <img src="images/paquet-cadeau.jpg" width="800" height="899" loading="lazy"
+             alt="Deux mains nouent une ficelle autour d’un paquet en papier kraft à pois">
+        <dl id="services" class="services"></dl>
+      </div>
+    </section>
+
+    <div class="motif" aria-hidden="true"></div>
+
+    <section id="lettre" class="lettre">
+      <div>
+        <h2>Les nouvelles</h2>
+        <ul id="nouveautes-liste" class="nouvelles" role="list"></ul>
+      </div>
+      <form id="formulaire-lettre" novalidate>
+        <h2>Les recevoir</h2>
+        <p>Un e-mail par mois, écrit par Hélène, avec les arrivages et les dates d’ateliers.</p>
+        <label for="lettre-email">Votre adresse e-mail</label>
+        <div class="lettre-ligne">
+          <input id="lettre-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" required aria-describedby="lettre-message lettre-note">
+          <button class="bouton bouton-plein" type="submit">S’inscrire</button>
+        </div>
+        <p id="lettre-message" class="lettre-message" role="status"></p>
+        <p id="lettre-note" class="lettre-note">Votre messagerie s’ouvre avec l’inscription déjà écrite. Pour arrêter, répondez « stop ».</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p><span data-texte="nom">L’Atelier du Coin</span><br><span data-texte="rue"></span>, <span data-texte="ville"></span></p>
+    <p>
+      <a data-lien="telephone" href="#visite"><span data-texte="telephone"></span></a><br>
+      <a data-lien="email" href="#visite"><span data-texte="email"></span></a>
+    </p>
+    <ul id="reseaux" role="list"></ul>
+    <p><a href="mentions-legales.html">Mentions légales</a><br><a href="mentions-legales.html#photos">Crédits photos</a></p>
+    <p class="pied-demo" data-demonstration hidden>Site de démonstration : la boutique, les créateurs, les produits et les coordonnées sont fictifs.</p>
+  </footer>
+
+  <dialog id="reservation" class="reservation" aria-labelledby="reservation-titre">
+    <button id="reservation-fermer" class="fermer" type="button" aria-label="Fermer">
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <h2 id="reservation-titre"></h2>
+    <p id="reservation-conditions"></p>
+    <label for="reservation-nom">Votre nom</label>
+    <input id="reservation-nom" type="text" autocomplete="name" maxlength="80">
+    <p class="reservation-legende">Le message</p>
+    <p id="reservation-message" class="reservation-message"></p>
+    <div id="reservation-envoi" class="reservation-envoi">
+      <a id="envoi-sms" class="bouton" href="#produits">Envoyer par SMS</a>
+      <a id="envoi-email" class="bouton" href="#produits">Envoyer par e-mail</a>
+    </div>
+    <p class="reservation-secours">Rien ne s’ouvre&nbsp;? <button id="copier" class="lien" type="button">Copier le message</button> et envoyez-le à <span id="reservation-destinataire"></span>.</p>
+    <p id="copie-statut" class="invisible" role="status"></p>
+  </dialog>
+</body>
+</html>
