@@ -254,7 +254,7 @@ h1 span { display: block; }
 .services dd { max-width: 46ch; }
 @media (min-width: 48rem) {
   .visite-grille { grid-template-columns: 1fr 1.6fr; gap: clamp(2rem, 6vw, 6rem); }
-  .visite-plan img { height: 100%; max-height: 34rem; object-fit: cover; object-position: 30% 50%; }
+  .visite-plan img { height: 100%; max-height: 34rem; object-fit: cover; object-position: 45% 50%; }
   .services-grille { grid-template-columns: 1fr 1.6fr; gap: clamp(2rem, 6vw, 6rem); }
   .services { grid-template-columns: 1fr 1fr; gap: 2rem; }
 }

@@ -16,13 +16,13 @@ const CONTENU = {
   email: "bonjour@latelierducoin.example",
 
   adresse: {
-    rue: "Angle rue Saint-Denis et rue des Glycines",
-    codePostal: "92700",
-    ville: "Colombes",
+    rue: "Angle rue Oberkampf et rue Saint-Maur",
+    codePostal: "75011",
+    ville: "Paris",
   },
 
   // Lien « Partager » de la fiche Google Maps ("" = créé d'après l'adresse)
-  lienGoogleMaps: "https://www.google.com/maps/search/?api=1&query=48.92385,2.25534",
+  lienGoogleMaps: "https://www.google.com/maps/search/?api=1&query=48.86566,2.37733",
 
   reseaux: [
     { nom: "Instagram", lien: "https://www.instagram.com/" },
@@ -50,11 +50,11 @@ const CONTENU = {
 
   // Photos dans images/createurs/
   createurs: [
-    { nom: "Maud Ferrand", metier: "Céramique, Colombes",
+    { nom: "Maud Ferrand", metier: "Céramique, Paris",
       photo: "maud-ferrand.jpg", largeur: 1000, hauteur: 1530,
       alt: "Des mains couvertes de terre montent un vase sur un tour de potier",
       texte: "Son tour est au fond d’un garage, derrière le stade. Maud y travaille porte ouverte dès qu’il fait plus de douze degrés. Elle prépare ses émaux elle-même et rate une fournée sur dix ; ce sont parfois les plus belles." },
-    { nom: "Yanis Belkacem", metier: "Cuir, La Garenne-Colombes",
+    { nom: "Yanis Belkacem", metier: "Cuir, Montreuil",
       photo: "yanis-belkacem.jpg", largeur: 1300, hauteur: 866,
       alt: "Gros plan sur des mains qui cousent une pièce de cuir à l’aiguille",
       texte: "Ancien cordonnier. Il coud tout à la main et reprend ses pièces à vie : rapportez-les, on les lui transmet." },
